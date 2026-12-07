@@ -5,7 +5,7 @@
 
 <!-- 2. Animated Typing Subtitle -->
 <div align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/curiousbabu">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Web+%26+Cloud+Architecture;Applied+ML+%26+Clinical+Data+Modeling;LLM+Pipelines%2C+Agents+%26+End-to-End+Builds" alt="Typing SVG" />
   </a>
 </div>
@@ -14,16 +14,16 @@
 
 <!-- 3. Socials & Live Profile Views Counter -->
 <div align="center">
-  <a href="https://linkedin.com/in/YOUR_USERNAME">
+  <a href="https://linkedin.com/in/ritobrata-nath">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/curiousbabu">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:you@example.com">
+  <a href="mailto:heynathbabu@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=1F6FEB" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=curiousbabu&style=flat-square&color=1F6FEB" alt="Profile Views" />
 </div>
 
 ---
@@ -44,17 +44,4 @@ class Ritobrata:
             "IITM Trading": "Real-time web platform on Cloud Firestore",
             "Kurious Machine": "Technical forum & developer infrastructure",
         }
-<!--
-**curiousbabu/curiousbabu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
