@@ -1,47 +1,47 @@
 ## Hi there 👋
+<!-- Animated Wave Header Banner -->
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=200&section=header&text=Ritobrata%20Nath&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Engineer%20%E2%80%A2%20Building%20End-to-End%20Systems&descAlignY=58&descSize=17&animation=fadeIn" alt="Header Banner" />
+</div>
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Full-Stack+%26+AI+Developer;Building+End-to-End+Systems;Always+Shipping" alt="Typing SVG" />
+<!-- Typing Subtitle -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=680&lines=ML+Pipelines+%7C+Full-Stack+Web+%7C+Cloud+Architecture;From+Data+Ingestion+%26+Modeling+to+Production+UI;Shipping+Fast%2C+Clean%2C+and+Scalable+Software" alt="Typing SVG" />
+</div>
 
 <br/>
 
-<!-- Profile Views & Social Badges -->
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=blue" alt="Profile Views" />
-<a href="https://linkedin.com/in/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:you@example.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
+<!-- Social & Profile Views Bar -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=1E3A8A" alt="Profile Views" />
+  <a href="https://linkedin.com/in/ritobrata-nath">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/curiousbabu">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:heynathbabu@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
 
 ---
 
-### Tech Stack
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,nodejs,postgres,firebase,docker,git,linux" alt="Tech Stack" />
-</div>
+### 👨‍💻 Developer Profile
 
----
+```python
+class Ritobrata:
+    def __init__(self):
+        self.name = "Ritobrata Nath"
+        self.focus = ["Machine Learning", "Full-Stack Engineering", "LLM Workflows"]
+        self.currently_building = [
+            "IITM Trading — Real-time web platform backed by Cloud Firestore",
+            "Kurious Machine — Developer community & technical infrastructure",
+        ]
+        self.philosophy = "Data in, rigorous validation, production deployment out."
 
-### GitHub Stats & Streaks
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-### Contribution Activity
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
+    def status(self) -> str:
+        return "Open to research collaborations, hackathons, and high-impact builds."
 <!--
 **curiousbabu/curiousbabu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
